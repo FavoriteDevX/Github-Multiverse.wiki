@@ -1,5 +1,5 @@
 
-<img width="1369" height="768" alt="image" src="https://github.com/user-attachments/assets/15d7e30c-2f5c-453b-9605-a65a7c3ed150" />
+<img width="1369" height="720" alt="image" src="https://github.com/user-attachments/assets/15d7e30c-2f5c-453b-9605-a65a7c3ed150" />
 
 Welcome to the Github-Multiverse wiki!
 
